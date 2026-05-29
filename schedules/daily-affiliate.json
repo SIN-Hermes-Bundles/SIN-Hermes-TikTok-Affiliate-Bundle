@@ -1,0 +1,14 @@
+{
+  "name": "tiktok-daily-affiliate-post",
+  "schedule": "0 13,19 * * *",
+  "description": "Postet 2x täglich TikTok mit Affiliate-Produkten",
+  "prompt": "Führe SIN-Hermes-TikTok-Affiliate-Bundle aus. Finde trending product via Intelligence Bundle. Poste TikTok mit Affiliate-Link. Nutze browser_snapshot + browser_click + browser_type. Niemals Tab schließen.",
+  "skills": [
+    "tiktok-login",
+    "tiktok-upload-video", 
+    "tiktok-tag-product",
+    "tiktok-publish"
+  ],
+  "enabled_toolsets": ["browser", "terminal", "skills"],
+  "note": "Aktiviere via: hermes cron create --name tiktok-daily-affiliate-post --schedule '0 13,19 * * *' --prompt '...' --skills tiktok-login,tiktok-upload-video,tiktok-tag-product,tiktok-publish"
+}

@@ -1,0 +1,6 @@
+config/tiktok.json
+__pycache__/
+*.pyc
+.DS_Store
+~/.hermes/tiktok_cookies.json
+~/.hermes/tiktok_post_log.json
